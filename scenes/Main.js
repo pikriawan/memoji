@@ -132,7 +132,7 @@ export default class Main extends Scene {
         return array.concat(array);
     }
 
-    generateRandomCardsIndex() {
+    generateRandomCardIndexes() {
         const cardsCount = this.row * this.column * 0.5;
         let indexes = [];
 
@@ -145,7 +145,7 @@ export default class Main extends Scene {
     }
 
     generateRandomCards() {
-        let indexes = this.duplicate(this.generateRandomCardsIndex());
+        let indexes = this.duplicate(this.generateRandomCardIndexes());
         indexes = this.shuffle(indexes);
         const cards = [];
         
